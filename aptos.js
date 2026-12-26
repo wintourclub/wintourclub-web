@@ -565,3 +565,5 @@ window.APT_DATA=[
 "v": true
 }
 ];
+
+(function(){var s=document.createElement('script');s.src='precios.js';document.head.appendChild(s)})();
